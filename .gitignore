@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+
+# Database & Private Runtime Data
+*.db
+*.sqlite
+*.sqlite3
+instance/
+storage/*
+!storage/.gitkeep
+reports/*
+!reports/.gitkeep
+sample_data/synthetic_documents/*.pdf
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

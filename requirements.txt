@@ -1,0 +1,33 @@
+# Core Web Framework & Auth
+Flask>=3.0.3,<4.0
+Flask-SQLAlchemy>=3.1.1,<4.0
+Flask-Login>=0.6.3,<1.0
+Flask-WTF>=1.2.1,<2.0
+WTForms>=3.1.2,<4.0
+SQLAlchemy>=2.0.35,<3.0
+Werkzeug>=3.0.4,<4.0
+python-dotenv>=1.0.1,<2.0
+
+# Document Processing, OCR & Matching
+PyMuPDF>=1.24.10
+Pillow>=10.4.0
+pytesseract>=0.3.13
+rapidfuzz>=3.9.7
+pandas>=2.2.2
+
+# Reporting, HTTP & Testing
+reportlab>=4.2.2
+requests>=2.32.3
+pytest>=8.3.3
+
+# Optional spaCy NLP (CareBridge AI works automatically without it using rule-based extraction)
+# Install separately if using Python 3.10-3.12 or with Visual C++ Build Tools:
+# pip install spacy && python -m spacy download en_core_web_sm
+
+# Optional PostgreSQL driver for production deployment:
+# psycopg2-binary>=2.9.9
+
+# Optional Hugging Face translation support (large download):
+# transformers>=4.44.2
+# sentencepiece>=0.2.0
+# torch>=2.4.1
